@@ -1,0 +1,31 @@
+# 1. Secrets & Environment Variables (CRITICAL)
+.env
+.env.local
+
+# 2. Virtual Environments
+.venv/
+venv/
+env/
+
+# 3. Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# 4. Python Cache & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# 5. IDE & Editor Settings
+.vscode/
+.idea/
+
+# 6. OS-Generated Files (Windows & macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 7. Temporary Office / Lock Files
+~$*.xlsx
+~$*.docx
